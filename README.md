@@ -31,7 +31,6 @@ python qat.py   --model gcn --split full
 python qat.py   --model gat --split full
 python brevitas_gnn.py fixed --model gcn --hidden 16 --lr 0.01  --split full
 python brevitas_gnn.py fixed --model gat --hidden 16 --lr 0.005 --split full
-python collect_results.py                            # logs/ -> results.csv + results tables
 ```
 
 Every run saves its output to `logs/`. Use `--datasets`, `--bits` and `--help` for more options.
