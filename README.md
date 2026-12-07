@@ -220,5 +220,4 @@ train.py            settings, training loop, logging, float training
 calibration.py      Max / MSE / KLD / Percentile ranges
 quantization.py     fake quantization helpers
 ptq.py, qat.py, pact_lsq.py, brevitas_gnn.py   the quantization methods
-collect_results.py  turns logs into results.csv and results.md
 ```
